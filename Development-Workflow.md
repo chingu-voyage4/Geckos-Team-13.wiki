@@ -1,5 +1,13 @@
 # Currently this is a ROUGH DRAFT!
 
+## Overview:
+1. assigned a task:  read requirements, ask for clarification where needed
+1. create a branch:  using issue #
+1. do the work!
+1. create a pull request
+1. revisions, as necessary
+1. merge w/develop
+
 From waffle/github, grab the issue # to create branch name  
 `#3-react-starter-app`
 ### best practice:
