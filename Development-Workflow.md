@@ -22,14 +22,15 @@ This is where naming conventions come in handy.  You should be able to auto-comp
 ## Back to github:
 create a PR (Pull Request) against `develop`
 
-## to pull down new branches
-`git pull`  
-`git checkout <newbranchname>`  
-
-
 ## code Review
-
+1. Request a Code Review (create a PR)
+1. Pull up the PR on GitHub and review what has changed
+1. Pull down the changes onto your localhost and test code meets Issue/Task requirements
+1. Provide feedback by either requesting change or approve to change
 
 # Troubleshooting
 Can't see the new branch?  
-`git pull`
+
+## to pull down new branches
+`git pull`  
+`git checkout <newbranchname>` 
