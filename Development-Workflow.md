@@ -2,6 +2,7 @@
 
 From waffle/github, grab the issue # to create branch name  
 `#3-react-starter-app`
+### best practice:  include issue #, all words lowercase and separated by hyphens
 
 ## On github:
 create new branch off of develop  
