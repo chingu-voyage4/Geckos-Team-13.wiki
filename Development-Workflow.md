@@ -1,6 +1,7 @@
 # Currently this is a ROUGH DRAFT!
 
 From waffle/github, grab the issue # to create branch name  
+`#3-react-starter-app`
 
 ## On github:
 create new branch off of develop  
@@ -17,6 +18,10 @@ git push
 
 ## Back to github:
 create a PR (Pull Request)
+
+## to pull down new branches
+git pull
+git checkout <newbranchname>
 
 
 ## code Review
