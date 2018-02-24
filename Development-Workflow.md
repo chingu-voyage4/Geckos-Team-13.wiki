@@ -5,7 +5,7 @@ From waffle/github, grab the issue # to create branch name
 ### best practice:
 #### include issue #, all words lowercase and separated by hyphens
 ### workflow:
-When a branch is created with the Issue#, automation should move to In Progress
+When a branch is created with the Issue#, automation should move to it along to "In Progress"
 
 ## On github:
 create new branch off of develop  
