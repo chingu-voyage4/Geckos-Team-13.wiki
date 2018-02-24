@@ -10,15 +10,16 @@ branch name should include reference number, be short yet descriptive, and be AL
 #8-search-box
 
 ## From localhost:
-git pull
-git checkout <newbranchname>
-make some changes
-git add .
-git commit -m "short yet descriptive message"
-git push
+This is where naming conventions come in handy.  You should be able to auto-complete your branchname
+`git pull`  
+`git checkout <newbranchname>`  
+`<write some code!>`  
+`git add .`  
+`git commit -m "short yet descriptive message"`  
+`git push`  
 
 ## Back to github:
-create a PR (Pull Request)
+create a PR (Pull Request) against `develop`
 
 ## to pull down new branches
 git pull
