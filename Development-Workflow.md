@@ -1,10 +1,11 @@
 # Currently this is a ROUGH DRAFT!
 
 ## Overview:
-1. assigned a task:  read requirements, ask for clarification where needed
-1. create a branch:  using issue #
-1. do the work!
+1. assigned a task:  read requirements, ask for clarification if needed
+1. create a branch using issue #
+1. complete the work order
 1. create a pull request
+1. code review by teammate
 1. revisions, as necessary
 1. merge w/develop
 
