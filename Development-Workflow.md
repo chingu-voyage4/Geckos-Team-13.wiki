@@ -23,8 +23,8 @@ This is where naming conventions come in handy.  You should be able to auto-comp
 create a PR (Pull Request) against `develop`
 
 ## to pull down new branches
-git pull
-git checkout <newbranchname>
+`git pull`  
+`git checkout <newbranchname>`  
 
 
 ## code Review
