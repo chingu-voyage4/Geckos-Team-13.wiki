@@ -10,7 +10,7 @@ branch name should include reference number, be short yet descriptive, and be AL
 #8-search-box
 
 ## From localhost:
-This is where naming conventions come in handy.  You should be able to auto-complete your branchname
+This is where naming conventions come in handy.  You should be able to auto-complete your branchname  
 `git pull`  
 `git checkout <newbranchname>`  
 `<write some code!>`  
