@@ -1,21 +1,19 @@
-# Currently this is a ROUGH DRAFT!
-
 Please Note: Issue / Task / Assignment are used interchangeably.
 
 ## Overview:
 1. Issue assigned
     1. read and understand Issue
     1. if required, ask for clarification
-1. create a branch on GitHub
-1. perform the required work
-1. review your code
-1. lint code
-1. create a pull request
-    1. code reviewed by teammate(s)
-    1. revisions, as necessary
-    1. merge w/develop
-    1. deal with mergin conflicts
-1. delete branch (if applicable)
+1. Create a branch on GitHub
+1. Perform the required work
+1. Review your code
+1. Lint code
+1. Create a pull request
+    1. Code reviewed by teammate(s)
+    1. Revisions, as necessary
+    1. Merge w/develop
+    1. Deal with merge conflicts
+1. Delete branch (if applicable)
 
 ### l33t:
 `git pull`  
