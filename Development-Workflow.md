@@ -1,7 +1,9 @@
 # Currently this is a ROUGH DRAFT!
 
 ## Overview:
-1. assigned a task:  read requirements, ask for clarification if needed
+1. Task/Issue assignment
+  1. read user story/requirements
+  1. ask for clarification if needed
 1. create a branch using issue #
 1. complete the work order
 1. create a pull request
