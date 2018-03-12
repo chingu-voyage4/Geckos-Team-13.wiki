@@ -18,8 +18,8 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 1. delete branch (if applicable)
 
 ### l33t:
-`git pull`
-`git checkout <branchname>`
+`git pull`  
+`git checkout <#branchname>`  
 `<rock out some code!>`  
 `git add .`  
 `git commit -m "short yet descriptive message"`  
