@@ -17,48 +17,76 @@ Please Note: Issue / Task / Assignment are used interchangeably.
     1. deal with mergin conflicts
 1. delete branch (if applicable)
 
+### l33t:
+`git pull`
+`git checkout <branchname>`
+`<rock out some code!>`  
+`git add .`  
+`git commit -m "short yet descriptive message"`  
+`git push` 
+
 # Issue assigned
 Assignee's should be assigned their Issues by the PM using waffle/github.  
 Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting.  There is always a chance the Issue should be broken up and/or rolled into another Issue.
 
-# create a branch on GitHub
-On either Waffle/GitHub, grab the Issue # and description to create branch name with.
-
-## Example branch name following best practices: 
-`#3-react-starter-app`
+# Create a branch on GitHub
+On either Waffle or GitHub, grab the Issue # and description to create a branch name with.
 
 ## branch naming best practice:
 * include issue # at start
 * all lowercase letters
 * words separated by hyphens
 
-The reason for starting with a number is that it is much easier to autocomplete by the Issue # rather than having to know what letter (or word) that the branch name starts with.  The branch name should be short, but descriptive and describe what the Issue is about, all lowercase letters (*nix is case sensitive), and not contain any spaces which can be replaced with hyphens.
+### Examples: 
+`#3-react-starter-app`
+`#52-list-visibility`
+`#65-delete-list-and-cards`
 
-### workflow:
-When a branch is created with the Issue#, automation should move to it along to "In Progress"
+The branch name should be short, but descriptive, and describe what the Issue is about, with all lowercase letters (because *nix-based operating systems are case sensitive), and not contain any spaces (which can be replaced with hyphens).  
 
-## On github:
-create new branch off of develop  
-branch name should include reference number, be short yet descriptive, and be ALL LOWERCASE lettering!  
-#8-search-box
+Starting with a number makes it easy to TAB-autocomplete (rather than having to know how the branch was named).
 
-## From localhost:
-This is where naming conventions come in handy.  You should be able to auto-complete your branchname  
-`git pull`  
-`git checkout <newbranchname>`  
-`<write some code!>`  
-`git add .`  
-`git commit -m "short yet descriptive message"`  
-`git push`  
+### Waffle workflow automation:
+When a branch is created with the Issue # in it, waffle automation moves the Issue to "In Progress".
 
-## Back to github:
-create a PR (Pull Request) against `develop`
+## On GitHub:
+Create the new branch off of develop  
 
-## code Review
-1. Request a Code Review (create a PR)
-1. Pull up the PR on GitHub and review what has changed
-1. Pull down the changes onto your localhost and test code meets Issue/Task requirements
-1. Provide feedback by either requesting change or approve to change
+## localhost
+This is where naming conventions come in handy.  You should be able to auto-complete your <#branchname> starting with the Issue #:  
+
+`git pull`
+`git checkout <#branchname>`
+
+By creating the branch on GitHub, the rest of the team can see that the Issue is In Progress, and you get to type less keystrokes!  
+
+# Review your code 
+You should quickly review your own code to ensure anything that is not necessary is removed and that comments are added wherever they might make sense.  This should be a quick and mini "code review" just to ensure your code is as close to production ready as possible.  This includes ensuring that your code is following best practices and coding standards.
+
+# lint code
+Code should always be linted before submitting a PR.  This is the first thing I check and reject during a PR (second being unit tests).  Don't waste other peoples time by being lazy!
+
+# unit tests
+Unit test should also be run to ensure they are passing before submitting your PR.
+
+# Back to github:
+Only after you are sure that your work order:
+
+* meets the requirements
+* coding standards followed
+* best practices adhered to
+* linting passes
+* unit tests pass
+
+should the PR be submitted.  Once that is done:  
+
+Create the PR (Pull Request) against `develop`
+
+## Then sit back and await your teammate reviewing your PR
+
+
+# delete branch (if applicable)
+Once the PR is merged, the branch can be deleted (provided it won't be needed again, like develop)
 
 # Troubleshooting
 Can't see the new branch?  
