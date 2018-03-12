@@ -35,9 +35,6 @@ If the requirements are not clear or feel too overwhelming, there is a chance th
 # 2. Create a branch on GitHub
 On GitHub, grab the Issue # and description to create the branch name with.
 
-### Waffle workflow automation:
-When a branch is created with the Issue # in it, waffle automation moves the Issue to "In Progress".
-
 The branch name should be short, but descriptive, and describe what the Issue is about, in all lowercase letters (because *nix-based operating systems are case sensitive), and not contain any spaces (which can be replaced with hyphens). 
 
 ## Best Practices for Naming Branches:
@@ -51,6 +48,9 @@ The branch name should be short, but descriptive, and describe what the Issue is
 `#65-delete-list-and-cards`  
 
 Starting the branch name with the Issue # makes it easier to TAB-autocomplete (rather than having to know how the branch was named).
+
+### Waffle workflow automation:
+When a branch is created with the Issue # in it, waffle automation moves the Issue to "In Progress".
 
 ## localhost
 This is where naming conventions come in handy!  When referencing a branch name, you can start with the Issue # to TAB-autocomplete the <#branchname>.  
