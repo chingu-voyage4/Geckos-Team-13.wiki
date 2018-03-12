@@ -58,7 +58,7 @@ This is where naming conventions come in handy.  You should be able to auto-comp
 
 By creating the branch on GitHub, the rest of the team can see that the Issue is In Progress, and you get to type less keystrokes!  
 
-# <a name="assigned"></a>Perform the required work!
+# <a name="dowo"></a>Perform the required work!
 Hope this one explains itself!
 
 # Review your code 
