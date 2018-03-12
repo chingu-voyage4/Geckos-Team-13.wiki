@@ -53,12 +53,9 @@ Starting the branch name with the Issue # makes it easier to TAB-autocomplete (r
 When a branch is created with the Issue # in it, waffle automation moves the Issue to "In Progress".
 
 ## localhost
-This is where naming conventions come in handy!  When referencing a branch name, you can start with the Issue # to TAB-autocomplete the <#branchname>.  
+This is where naming conventions come in handy!  After the branch is created on GitHub, perform a `git pull` to pull down the new branch(es).  Then start typing `git checkout <##>` where the <##> is your Issue number, and then TAB to autocomplete the <#branchname>.  
 
-`git pull`
-`git checkout <#123-branchname>`
-
-Also, by creating the branch on GitHub, the rest of the team can see that the Issue is In Progress, and you get to type less keystrokes!  
+Also, because we created the branch on GitHub, the rest of the team can see that the Issue is In Progress, and you get to type less keystrokes!  
 
 <a name="dowo"></a>
 # Perform the required work!
