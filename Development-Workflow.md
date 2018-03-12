@@ -1,4 +1,5 @@
-Please Note: Issue / Task / Assignment are used interchangeably.
+Please Note: Issue / Task / Assignment are used interchangeably.  
+Other services (like Waffle/Trello) may be used in addition to GitHub.
 
 ## Overview:
 1. [Issue assigned](#assigned)
@@ -23,12 +24,14 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 `git push` 
 
 # <a name="assigned"></a>Issue assigned
-Assignee's should be assigned their Issues by the PM using waffle/github.  
+Assignee's should be assigned their Issues by the PM using GitHub (or waffle in this instance).  
 
-Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting.  There is always a chance the Issue should be broken up and/or rolled into another Issue.
+Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting if you are not.
+
+If the requirements are not clear or feel too overwhelming, there is a chance the Issue should be broken up.
 
 # <a name="gitbranch"></a>Create a branch on GitHub
-On either Waffle or GitHub, grab the Issue # and description to create a branch name with.
+On GitHub, grab the Issue # and description to create a branch name with.
 
 ## branch naming best practice:
 * include issue # at start
