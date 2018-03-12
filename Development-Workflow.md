@@ -8,6 +8,7 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 1. [Perform the required work](#dowo)
 1. [Review your code](#minireview)
 1. [Lint code](#lint)
+1. [Unit Tests](#unittests)
 1. [Create a pull request](#submitpr)
     1. Code reviewed by teammate(s)
     1. Revisions, as necessary
