@@ -1,7 +1,7 @@
 Please Note: Issue / Task / Assignment are used interchangeably.
 
 ## Overview:
-1. Issue assigned
+1. [Issue assigned](#assigned)
     1. read and understand Issue
     1. if required, ask for clarification
 1. Create a branch on GitHub
@@ -23,7 +23,7 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 `git commit -m "short yet descriptive message"`  
 `git push` 
 
-# Issue assigned
+# <a name="assigned"></a>Issue assigned
 Assignee's should be assigned their Issues by the PM using waffle/github.  
 Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting.  There is always a chance the Issue should be broken up and/or rolled into another Issue.
 
