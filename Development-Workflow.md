@@ -26,7 +26,7 @@ Other services (like Waffle/Trello) may be used in addition to GitHub.
 # <a name="assigned"></a>Issue assigned
 Assignee's should be assigned their Issues by the PM using GitHub (or waffle in this instance).  
 
-Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting if you are not.
+Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting if you are not clear on the requirements.
 
 If the requirements are not clear or feel too overwhelming, there is a chance the Issue should be broken up.
 
@@ -63,6 +63,8 @@ By creating the branch on GitHub, the rest of the team can see that the Issue is
 
 # <a name="dowo"></a>Perform the required work!
 Hope this one explains itself!
+
+If you get stuck, search and/or ask for help!  
 
 # <a name="minireview"></a>Review your code 
 You should quickly review your own code to ensure anything that is not necessary is removed and that comments are added wherever they might make sense.  This should be a quick and mini "code review" just to ensure your code is as close to production ready as possible.  This includes ensuring that your code is following best practices and coding standards.
