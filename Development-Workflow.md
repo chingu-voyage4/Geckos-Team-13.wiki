@@ -26,24 +26,24 @@ Other services (like Waffle/Trello) may be used in addition to GitHub.
 # <a name="assigned"></a>Issue assigned
 Assignee's should be assigned their Issues by the PM using GitHub (or waffle in this instance).  
 
-Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting if you are not clear on the requirements.
+Review the assignment to ensure that you are clear on the requirements and ask for clarification *before* starting coding.
 
-If the requirements are not clear or feel too overwhelming, there is a chance the Issue should be broken up.
+If the requirements are not clear or feel too overwhelming, there is a chance the Issue should be broken down into more tasks.
 
 # <a name="gitbranch"></a>Create a branch on GitHub
 On GitHub, grab the Issue # and description to create a branch name with.
 
-## branch naming best practice:
-* include issue # at start
+The branch name should be short, but descriptive, and describe what the Issue is about, with all lowercase letters (because *nix-based operating systems are case sensitive), and not contain any spaces (which can be replaced with hyphens).  
+
+## Best Practices for Naming Branches:
+* start name with the issue #
 * all lowercase letters
 * words separated by hyphens
 
 ### Examples: 
-`#3-react-starter-app`
-`#52-list-visibility`
-`#65-delete-list-and-cards`
-
-The branch name should be short, but descriptive, and describe what the Issue is about, with all lowercase letters (because *nix-based operating systems are case sensitive), and not contain any spaces (which can be replaced with hyphens).  
+`#3-react-starter-app`  
+`#52-list-visibility`  
+`#65-delete-list-and-cards`  
 
 Starting with a number makes it easy to TAB-autocomplete (rather than having to know how the branch was named).
 
