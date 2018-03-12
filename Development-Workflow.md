@@ -4,8 +4,8 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 1. [Issue assigned](#assigned)
     1. read and understand Issue
     1. if required, ask for clarification
-1. Create a branch on GitHub
-1. Perform the required work
+1. [Create a branch on GitHub](#gitbranch)
+1. [Perform the required work](#dowo)
 1. Review your code
 1. Lint code
 1. Create a pull request
@@ -27,7 +27,7 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 Assignee's should be assigned their Issues by the PM using waffle/github.  
 Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting.  There is always a chance the Issue should be broken up and/or rolled into another Issue.
 
-# Create a branch on GitHub
+# <a name="gitbranch"></a>Create a branch on GitHub
 On either Waffle or GitHub, grab the Issue # and description to create a branch name with.
 
 ## branch naming best practice:
@@ -57,6 +57,9 @@ This is where naming conventions come in handy.  You should be able to auto-comp
 `git checkout <#branchname>`
 
 By creating the branch on GitHub, the rest of the team can see that the Issue is In Progress, and you get to type less keystrokes!  
+
+# <a name="assigned"></a>Perform the required work!
+Hope this one explains itself!
 
 # Review your code 
 You should quickly review your own code to ensure anything that is not necessary is removed and that comments are added wherever they might make sense.  This should be a quick and mini "code review" just to ensure your code is as close to production ready as possible.  This includes ensuring that your code is following best practices and coding standards.
