@@ -6,14 +6,14 @@ Please Note: Issue / Task / Assignment are used interchangeably.
     1. if required, ask for clarification
 1. [Create a branch on GitHub](#gitbranch)
 1. [Perform the required work](#dowo)
-1. Review your code
-1. Lint code
-1. Create a pull request
+1. [Review your code](#minireview)
+1. [Lint code](#lint)
+1. [Create a pull request](#submitpr)
     1. Code reviewed by teammate(s)
     1. Revisions, as necessary
     1. Merge w/develop
     1. Deal with merge conflicts
-1. Delete branch (if applicable)
+1. [Delete branch (if applicable)](#deletebranch)
 
 ### l33t:
 `git pull`  
@@ -61,16 +61,16 @@ By creating the branch on GitHub, the rest of the team can see that the Issue is
 # <a name="dowo"></a>Perform the required work!
 Hope this one explains itself!
 
-# Review your code 
+# <a name="minireview"></a>Review your code 
 You should quickly review your own code to ensure anything that is not necessary is removed and that comments are added wherever they might make sense.  This should be a quick and mini "code review" just to ensure your code is as close to production ready as possible.  This includes ensuring that your code is following best practices and coding standards.
 
-# lint code
+# <a name="lint"></a>lint code
 Code should always be linted before submitting a PR.  This is the first thing I check and reject during a PR (second being unit tests).  Don't waste other peoples time by being lazy!
 
-# unit tests
+# <a name="unittests"></a>unit tests
 Unit test should also be run to ensure they are passing before submitting your PR.
 
-# Back to github:
+# <a name="submitpr"></a>Back to github:
 Only after you are sure that your work order:
 
 * meets the requirements
@@ -86,10 +86,10 @@ Create the PR (Pull Request) against `develop`
 ## Then sit back and await your teammate reviewing your PR
 
 
-# delete branch (if applicable)
+# <a name="deletebranch"></a>delete branch (if applicable)
 Once the PR is merged, the branch can be deleted (provided it won't be needed again, like develop)
 
-# Troubleshooting
+# <a name="troubleshoot"></a>Troubleshooting
 Can't see the new branch?  
 
 ## to pull down new branches
