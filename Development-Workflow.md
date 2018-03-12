@@ -1,22 +1,38 @@
 # Currently this is a ROUGH DRAFT!
 
-## Overview:
-1. Task/Issue assignment
-    1. read user story/requirements
-    1. ask for clarification if needed
-1. create a branch using issue #
-1. complete the work order
-1. create a pull request
-1. code review by teammate
-1. revisions, as necessary
-1. merge w/develop
+Please Note: Issue / Task / Assignment are used interchangeably.
 
-From waffle/github, grab the issue # to create branch name  
+## Overview:
+1. Issue assigned
+    1. read and understand Issue
+    1. if required, ask for clarification
+1. create a branch on GitHub
+1. perform the required work
+1. review your code
+1. lint code
+1. create a pull request
+    1. code reviewed by teammate(s)
+    1. revisions, as necessary
+    1. merge w/develop
+    1. deal with mergin conflicts
+1. delete branch (if applicable)
+
+# Issue assigned
+Assignee's should be assigned their Issues by the PM using waffle/github.  
+Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting.  There is always a chance the Issue should be broken up and/or rolled into another Issue.
+
+# create a branch on GitHub
+On either Waffle/GitHub, grab the Issue # and description to create branch name with.
+
+## Example branch name following best practices: 
 `#3-react-starter-app`
-### best practice:
-* include issue #
+
+## branch naming best practice:
+* include issue # at start
 * all lowercase letters
-* separated by hyphens
+* words separated by hyphens
+
+The reason for starting with a number is that it is much easier to autocomplete by the Issue # rather than having to know what letter (or word) that the branch name starts with.  The branch name should be short, but descriptive and describe what the Issue is about, all lowercase letters (*nix is case sensitive), and not contain any spaces which can be replaced with hyphens.
 
 ### workflow:
 When a branch is created with the Issue#, automation should move to it along to "In Progress"
