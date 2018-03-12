@@ -14,3 +14,14 @@
 Approve if all is met
 Request changes
 Reject (?)
+
+If approved and merged, Delete branch (if needed)
+
+
+Code Review:
+Is anything hard coded?
+Functional (vs imperative)?
+Does it follow coding standards?
+Are there unit tests written?
+Ask questions!
+
