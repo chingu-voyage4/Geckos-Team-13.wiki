@@ -26,6 +26,7 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 
 # <a name="assigned"></a>Issue assigned
 Assignee's should be assigned their Issues by the PM using waffle/github.  
+
 Review the assignment to ensure you are clear on the requirements for the assigned Issue and ask for clarification on what should be done before starting.  There is always a chance the Issue should be broken up and/or rolled into another Issue.
 
 # <a name="gitbranch"></a>Create a branch on GitHub
