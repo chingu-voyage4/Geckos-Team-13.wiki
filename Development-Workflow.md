@@ -12,7 +12,10 @@
 From waffle/github, grab the issue # to create branch name  
 `#3-react-starter-app`
 ### best practice:
-#### include issue #, all lowercase letters, separated by hyphens
+* include issue #
+* all lowercase letters
+* separated by hyphens
+
 ### workflow:
 When a branch is created with the Issue#, automation should move to it along to "In Progress"
 
