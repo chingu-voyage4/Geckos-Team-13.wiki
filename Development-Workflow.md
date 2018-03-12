@@ -13,7 +13,7 @@ Other services (like Waffle/Trello) may be used in addition to GitHub.
     1. Revisions, as necessary
     1. Merge w/develop
     1. Deal with merge conflicts
-1. [Delete branch (if applicable)](#deletebranch)
+1. [Delete branch](#deletebranch) (if applicable)
 
 ### l33t:
 `git pull`  
