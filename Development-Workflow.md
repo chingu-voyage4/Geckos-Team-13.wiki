@@ -2,8 +2,6 @@ Please Note: Issue / Task / Assignment are used interchangeably.
 
 ## Overview:
 1. [Issue assigned](#assigned)
-    1. read and understand Issue
-    1. if required, ask for clarification
 1. [Create a branch on GitHub](#gitbranch)
 1. [Perform the required work](#dowo)
 1. [Review your code](#minireview)
