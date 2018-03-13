@@ -8,7 +8,6 @@ Other services (like Waffle/Trello) may be used in addition to GitHub.
 1. [Review and test your code](#review)
 1. [Create a pull request](#submitpr)
 1. [Delete branch](#deletebranch) (if applicable)
-1. [Troubleshooting](#trouble)
 
 ### l33t:
 `git pull`  
@@ -107,11 +106,3 @@ Incorporate this:
 <a name="deletebranch"></a>
 # 6. Delete branch (if applicable)
 Once the PR is merged, the branch can be deleted (provided it won't be needed again, like develop)
-
-<a name="trouble"></a>
-# Troubleshooting
-Can't checkout a branch that you know exists?   
-
-## to pull down new branches
-`git pull`  
-`git checkout <branchname>` 
