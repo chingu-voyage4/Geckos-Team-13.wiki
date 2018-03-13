@@ -9,6 +9,7 @@ There may have been something left behind:
 `npm install`
 
 ## Can't see a new branch?
-to pull down new branches
+to pull down new branches  
 `git pull`  
-`git checkout <branchname>` 
+`git checkout <branchname>`   
+
