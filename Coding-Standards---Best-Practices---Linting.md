@@ -1,4 +1,4 @@
-# Linting (based on our voting):  
+# Linting:  
 * Forced semi-colons
 * 4 spaces
 
