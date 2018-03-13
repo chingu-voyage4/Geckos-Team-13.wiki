@@ -4,9 +4,9 @@ Don't forget to install the dependencies after downloading the repo or pulling d
 `npm install`
 
 ### still not working?
-There may have been something left behind:
-`sudo rm -R node_modules`
-`npm install`
+There may have been something left behind:  
+`sudo rm -R node_modules`  
+`npm install`  
 
 ## Can't see a new branch?
 to pull down new branches  
