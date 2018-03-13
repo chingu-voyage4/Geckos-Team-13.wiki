@@ -79,7 +79,6 @@ Code should always be linted before submitting a PR.  This is the first thing I 
 ## unit tests
 Unit test should also be run to ensure they are passing before submitting your PR.
 
-# Back to github:
 Only after you are sure that your work order:
 
 * meets the requirements
