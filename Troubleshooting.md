@@ -1,5 +1,5 @@
 ## Unable to run the project?
-Don't forget to install the dependencies after downloading from the repo.  The `node_modules` folder should not be checked into the repo and added to the `.gitignore` file:
+Don't forget to install the dependencies after downloading the repo or pulling down a new and/or updated branch.  The `node_modules` folder is not checked into the repo because it is added to the `.gitignore` file and should be installed locally before running the project:
 
 `npm install`
 
