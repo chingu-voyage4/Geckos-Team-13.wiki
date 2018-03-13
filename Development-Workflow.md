@@ -5,15 +5,10 @@ Other services (like Waffle/Trello) may be used in addition to GitHub.
 1. [Issue assigned](#assigned)
 1. [Create a branch on GitHub](#gitbranch)
 1. [Perform the required work](#dowo)
-1. [Review your code](#minireview)
-1. [Lint code](#lint)
-1. [Unit Tests](#unittests)
+1. [Review and test your code](#review)
 1. [Create a pull request](#submitpr)
-    1. Code reviewed by teammate(s)
-    1. Revisions, as necessary
-    1. Merge w/develop
-    1. Deal with merge conflicts
 1. [Delete branch](#deletebranch) (if applicable)
+1. [Troubleshooting](#trouble)
 
 ### l33t:
 `git pull`  
@@ -47,59 +42,76 @@ The branch name should be short, but descriptive, and describe what the Issue is
 `#52-list-visibility`  
 `#65-delete-list-and-cards`  
 
-Starting the branch name with the Issue # makes it easier to TAB-autocomplete (rather than having to know how the branch was named).
+Starting the branch name with the Issue # makes it easier to TAB-autocomplete a branch name (rather than having to know how/what the branch was named).
 
 ### Waffle workflow automation:
 When a branch is created with the Issue # in it, waffle automation moves the Issue to "In Progress".
 
 ## localhost
-This is where naming conventions come in handy!  After the branch is created on GitHub, perform a `git pull` to pull down the new branch(es).  Then start typing `git checkout <##>` where the <##> is your Issue number, and then TAB to autocomplete the <#branchname>.  
+This is where naming conventions come in handy!
+
+After the branch is created on GitHub, perform a `git pull` locally to pull down the new branch(es).  Then start typing `git checkout <##>` where the <##> is your Issue number, and press the <TAB> key to autocomplete the rest of the <#branchname>.  
 
 Also, because we created the branch on GitHub, the rest of the team can see that the Issue is In Progress, and you get to type less keystrokes!  
 
 <a name="dowo"></a>
-# Perform the required work!
+# 3. Perform the required work!
 Hope this one explains itself!
 
-If you get stuck, search and/or ask for help!  Your teammates might be able to quickly tell you the fix for something that would have taken you hours yourself to troubleshoot!
+If you get stuck, search and/or ask for help!  Someone might be able to quickly tell you the fix for something that would have taken you hours yourself to troubleshoot!
 
-<a name="minireview"></a>
-# Review your code 
-You should quickly review your own code to ensure anything that is not necessary is removed and that comments are added wherever they are needed.  This should be a quick and "mini code review" to ensure your code is as close to production ready as possible.  This includes ensuring that your code is following all best practices and coding standards.
+<a name="review"></a>
+# 4. Review and test your code  
 
-Don't waste other peoples time by being lazy!
+Before submitting a PR, you should a quick code review yourself to ensure you are not wasting a teammates time!
 
-<a name="lint"></a>
-# lint code
+* ensure coding standards and best practices were followed
+* any unnecessary/broken code is removed completely and NOT commented out
+* comments are added where appropriate
+* linting passes
+* unit tests pass
+
+Don't waste other peoples time by being lazy by ensuring your code is ready for review!  That is, your "final paper" is ready for submission for grading.
+
+## lint code
 Code should always be linted before submitting a PR.  This is the first thing I check and reject during a PR (second being unit tests).  
 
-<a name="unittests"></a>
-# unit tests
+## unit tests
 Unit test should also be run to ensure they are passing before submitting your PR.
 
-<a name="submitpr"></a>
 # Back to github:
 Only after you are sure that your work order:
 
 * meets the requirements
-* coding standards followed
+* coding standards were followed
 * best practices adhered to
 * linting passes
 * unit tests pass
 
-should the PR be submitted.  Once that is done:  
+should the PR be submitted.
 
-Create the PR (Pull Request) against `develop`
+<a name="submitpr"></a>
+# 5. Create a pull request
 
-## Then sit back and await your teammate reviewing your PR
+Create the PR (Pull Request) against `develop` on GitHub.
+
+Be sure to tag at least two teammates for review to help ensure its completed in a timely fashion.
+
+## After the PR is submitted, sit back and await your PR review!
+
+Incorporate this:
+1. Code reviewed by teammate(s)
+1. Revisions, as necessary
+1. Merge w/develop
+1. Deal with merge conflicts
 
 <a name="deletebranch"></a>
 # delete branch (if applicable)
 Once the PR is merged, the branch can be deleted (provided it won't be needed again, like develop)
 
-<a name="troubleshoot"></a>
+<a name="trouble"></a>
 # Troubleshooting
-Can't see the new branch?  
+Can't checkout a branch that you know exists?   
 
 ## to pull down new branches
 `git pull`  
