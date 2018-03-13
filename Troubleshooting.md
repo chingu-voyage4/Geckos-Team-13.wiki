@@ -3,7 +3,7 @@ Don't for get to run install dependancies after downloading from the repo.  The 
 
 `npm install`
 
-## still not working?
+### still not working?
 There may have been something left behind:
 `sudo rm -R node_modules`
 `npm install`
