@@ -105,7 +105,7 @@ Incorporate this:
 1. Deal with merge conflicts
 
 <a name="deletebranch"></a>
-# delete branch (if applicable)
+# 6. delete branch (if applicable)
 Once the PR is merged, the branch can be deleted (provided it won't be needed again, like develop)
 
 <a name="trouble"></a>
