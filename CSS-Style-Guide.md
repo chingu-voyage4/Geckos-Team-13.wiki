@@ -22,3 +22,35 @@ We expect that as team members create components, they will also create CSS styl
 6. Check your work. Make sure everything still looks right, not just in your component, but in all components. 
 
 ## Style Guide
+
+### 1. Colors & Color Schemes 
+Please note color names given here are for reference only; they do not necessarily correspond to predefined CSS color names. Examples of use on site provided alongside colors.
+
+**Neutral Colors (for cards, lists, dropdown menus)**
+* Gray - #E2E4E6 - rgb(226, 228, 230) (Basic list color)
+* White - #FFFFFF - rgb(255, 255, 255) (Basic card color)
+* Light Gray - #D6DADC - rgb(214, 218, 220) (used for mouseover of cards, for instance.)
+* Dark Gray - #CDD2D4 - rgb(205, 210, 212) (used for mouseover of Add a Card button.)
+
+**Blue Color Scheme**
+* Dark Blue - #xxx - rgb() (For header & "Add a List" button)
+* Blue - #xxx - rgb() (For background color)
+* Darker Blue - #xxx - rgb() (For "Add a List" mouseover)
+
+**Green Color Scheme**
+* Dark Green- #xxx - rgb() (For header & "Add a List" button)
+* Green - #xxx - rgb() (For background color)
+* Darker Green - #xxx - rgb() (For "Add a List" mouseover)
+
+**Orange Color Scheme**
+* Dark Orange - #xxx - rgb() (For header & "Add a List" button)
+* Orange - #xxx - rgb() (For background color)
+* Darker Orange - #xxx - rgb() (For "Add a List" mouseover)
+
+**Red Color Scheme**
+* Dark Red - #xxx - rgb() (For header & "Add a List" button)
+* Red - #xxx - rgb() (For background color)
+* Darker Red - #xxx - rgb() (For "Add a List" mouseover)
+  
+
+
