@@ -33,24 +33,30 @@ Please note color names given here are for reference only; they do not necessari
 * Dark Gray - #CDD2D4 - rgb(205, 210, 212) (used for mouseover of Add a Card button.)
 
 **Blue Color Scheme**
-* Dark Blue - #xxx - rgb() (For header & "Add a List" button)
-* Blue - #xxx - rgb() (For background color)
-* Darker Blue - #xxx - rgb() (For "Add a List" mouseover)
+* Dark Blue - #0067A3 - rgb(0, 103, 163) (For header & "Add a List" button)
+* Blue - #0079BF - rgb(0, 121, 191) (For background color)
 
 **Green Color Scheme**
-* Dark Green- #xxx - rgb() (For header & "Add a List" button)
-* Green - #xxx - rgb() (For background color)
-* Darker Green - #xxx - rgb() (For "Add a List" mouseover)
+* Dark Green- #458131- rgb(69, 129, 49) (For header & "Add a List" button)
+* Green - #519839- rgb(81, 152, 57) (For background color)
 
 **Orange Color Scheme**
-* Dark Orange - #xxx - rgb() (For header & "Add a List" button)
-* Orange - #xxx - rgb() (For background color)
-* Darker Orange - #xxx - rgb() (For "Add a List" mouseover)
+* Dark Orange - #B37B2C- rgb(179, 123, 44) (For header & "Add a List" button)
+* Orange - #D29034 - rgb(210, 144, 52) (For background color)
 
 **Red Color Scheme**
-* Dark Red - #xxx - rgb() (For header & "Add a List" button)
-* Red - #xxx - rgb() (For background color)
-* Darker Red - #xxx - rgb() (For "Add a List" mouseover)
-  
+* Dark Red - #963C2B - rgb(150, 60, 43) (For header & "Add a List" button)
+* Red - #B04632 - rgb(176, 70, 50) (For background color)
+
+### 2. Fonts and Text
+
+* **Font Size** is generally 14px
+* **Font Family** breaks down as: `Helvetica Neue,Arial,Helvetica,sans-serif`
+* Text color is white on header and background, black on cards/lists and in menus (some text is also gray, check Trello app to confirm when making components.)
+
+### 3. Buttons
+
+### 4. Links
+
 
 
